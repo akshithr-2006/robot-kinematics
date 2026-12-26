@@ -2,6 +2,8 @@
 
 # Week 1 Notes — Maths & Vectors
 
+# DAY - 1
+
 ## 1. Notes (in my own words)
 
 1. **What a vector is:** A vector is an arrow with a magnitude (length) and a direction. In coordinates, `(2, 1)` means moving 2 units right and 1 unit up from the origin.
@@ -30,4 +32,5 @@ Given:
 - **$\mathbf{a} + \mathbf{b} + \mathbf{c}$:** Continue from $(4, 3)$ by drawing $\mathbf{c} = (-2, 2)$ to land at $(2, 5)$.
 - **$2\mathbf{a} - \mathbf{b}$:** Draw $2\mathbf{a} = (6, 2)$ from $(0, 0)$, then add $-\mathbf{b} = (-1, -2)$ from $(6, 2)$ to land at $(5, 0)$.
 
-![Hand-drawn vector check on graph paper](assets/vectors-graph.jpg)
+# DAY - 2
+![Week 1 Handwritten Notes](assets/week1(DAY-2)-handwritten-notes.png)
