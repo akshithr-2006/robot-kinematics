@@ -6,4 +6,4 @@
 ![Week 1 Handwritten Notes](assets/week1-day1-notes.png)
 
 # DAY - 2
-![Week 1 Handwritten Notes](assets/week1(DAY-2)-handwritten-notes.png)
+![Week 1 Day 2 Handwritten Notes](assets/week1-day2-notes.png)
